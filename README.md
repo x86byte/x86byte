@@ -3,8 +3,6 @@
 
 ### Current Research & Engineering
 
-* x86/x64 to LLVM IR Lifter
-* LLM based Decompiler
 * Bin2Bin Obfuscation Engineering (**Ent8**)
 * Compiler Infrastructure & **LLVM** Internals
 * Retrieval-Augmented Generation (**RAG**) Systems
