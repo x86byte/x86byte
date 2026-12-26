@@ -3,7 +3,6 @@
 
 ### Current Research & Engineering
 
-* Bin2Bin Obfuscation Engineering ([**ent8**](https://github.com/x86byte/ent8) · [ent8.site](https://ent8.site))
 * Compiler Infrastructure & **LLVM** Internals
 * Retrieval-Augmented Generation (**RAG**) Systems
 * Compiler Design & Backend Engineering
