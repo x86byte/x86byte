@@ -10,6 +10,13 @@
 
 ---
 
+### Currently Working On
+
+* **Translucid**: Binary lifting and control-flow recovery framework for x86-64 binaries.
+* **RECAST**: Windows PE binary rewriting and software protection framework.
+
+---
+
 ### Core Expertise
 
 * Reverse Engineering & Threat Analysis
